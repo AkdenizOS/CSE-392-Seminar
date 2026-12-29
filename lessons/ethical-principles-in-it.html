@@ -1,0 +1,142 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final</span>
+    <span class="src">Konu 6 · <a href="https://github.com/AkdenizOS/CSE-392-Seminar/blob/main/resources/slides/final/06-ethical-principles-in-it.pdf" target="_blank" rel="noopener noreferrer">Hoca slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Bilişim Teknolojilerinde Etik İlkeler</h1>
+  <p class="lead">Etik ve ahlak ayrımı, mesleki etik, NSPE Mühendislik Etik Kodu, BT'de etik ve hukuki sorunlar, Bilgisayar Etiğinin 10 Emri, yaygın siber suçlar ve Bilişim Hukuku.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="ethics-morality-professional" data-min="4">
+  <h2>Etik, Ahlak, Mesleki Etik ve Mühendislik Etiği</h2>
+  <p><strong>Ethics (Etik)</strong>, Yunanca alışkanlık, gelenek veya karakter anlamına gelen <em>ethos</em> kökünden gelir ve bireyler ile toplum için neyin iyi/kötü, doğru/yanlış olduğunu inceleyen ahlaki ilkeler sistemidir (<em>moral philosophy</em>).</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Karşılaştırma</th><th>Bireysel / İçsel Kavram</th><th>Topluluk / Kurumsal Kavram</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Morality vs. Ethics</strong></td><td><strong>Morals (Ahlak):</strong> Daha çok bireyleri etkileyen doğru–yanlış rehberleri.</td><td><strong>Ethics (Etik):</strong> Daha geniş gruplar ve topluluklar için kılavuz; kültürel temeli daha belirgindir.</td></tr>
+        <tr><td><strong>Values vs. Professional Ethics</strong></td><td><strong>Values (Değerler):</strong> Her bireye özgü olabilen kişisel ilkeler.</td><td><strong>Professional Ethics:</strong> Meslek örgütlerince yazılı kurallara bağlanmış (<em>codified</em>) davranış standartları; ihlalde disiplin yaptırımı doğar.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p><strong>Engineering Ethics (Mühendislik Etiği)</strong>, mühendislik ve teknoloji geliştirme sürecinde bireylerin ve kurumların karşılaştığı ahlaki sorunları inceler. Bilgisayar mühendisleri için üç temel etik kod öne çıkar: <strong>IEEE Code of Ethics</strong>, <strong>IEEE-CS/ACM Software Engineering Code of Ethics</strong> ve <strong>NSPE (National Society of Professional Engineers) Code of Ethics</strong>.</p>
+</section>
+
+<section class="lsec" id="nspe-code" data-min="5">
+  <h2>NSPE Mühendislik Etik Kodu</h2>
+  <p>NSPE Etik Kodu, mühendislerin dürüstlük, doğruluk, tarafsızlık ve kamu refahını koruma konusundaki en yüksek standartlara uymasını şart koşar:</p>
+
+  <div class="box box--rule"><span class="box__label">NSPE 6 Genel Kuralı (General Rules)</span>
+    <ol>
+      <li><strong>Kamu güvenliğini, sağlığını ve refahını her şeyin üstünde tut</strong> (<em>Hold paramount the safety, health, and welfare of the public</em>). Can veya mal güvenliğini tehlikeye atan biçimde yargın geçersiz kılınırsa işvereni/müşteriyi ve yetkili mercileri bilgilendir.</li>
+      <li><strong>Yalnızca yetkinlik alanlarında hizmet ver:</strong> Eğitim veya deneyimin olmayan plan ve belgelere imza atma; koordinasyon yürütüyorsan her teknik bölüm yalnızca onu hazırlayan yetkin mühendislerce imzalanmalıdır.</li>
+      <li><strong>Kamu açıklamalarını yalnızca nesnel ve doğru biçimde yap:</strong> İlgili tüm verileri ve tarihini belirt; çıkar gruplarının finanse ettiği teknik görüşlerde ilgili tarafları açıkça beyan et.</li>
+      <li><strong>İşveren veya müşteri için sadık vekil (faithful agent/trustee) olarak davran:</strong> Çıkar çatışmalarını (<em>conflicts of interest</em>) bildir; aynı proje için tüm tarafların açık onayı olmadan birden fazla taraftan ücret alma; dış aktörlerden rüşvet/çıkar kabul etme.</li>
+      <li><strong>Aldatıcı eylemlerden kaçın:</strong> Niteliklerini veya geçmiş rollerini abartma/tahrif etme; iş almak için komisyon, hediye veya siyasi katkı sunma.</li>
+      <li><strong>Mesleğin onurunu ve yararlılığını artıracak biçimde etik ve yasal davran.</strong></li>
+    </ol>
+  </div>
+
+  <p>Ayrıca NSPE'nin <strong>9 Mesleki Yükümlülüğü (Professional Obligations)</strong> gizli bilgilerin izinsiz açıklanmamasını, başka mühendislerin itibarını haksız yere zedelememeyi, yapılan mühendislik işinde emeği geçenlere hak ettiği takdiri (<em>credit</em>) vermeyi ve mesleki faaliyetlerin kişisel sorumluluğunu üstlenmeyi vurgular.</p>
+</section>
+
+<section class="lsec" id="it-ethical-issues-commandments" data-min="5">
+  <h2>BT'de Etik Sorunlar ve Bilgisayar Etiğinin 10 Emri</h2>
+  <p>Slaytlar bilişim dünyasındaki etik gerilimleri iki tamamlayıcı çerçevede ele alır:</p>
+  <ul>
+    <li><strong>Bilgisayar Mühendisliğinde 7 Etik Sorun:</strong> <em>Personal Privacy</em>, <em>Access Right</em> (yetkisiz erişime karşı Intrusion Detection Systems — IDS), <em>Harmful Actions</em> (dosya/program bozma veya silme), <em>Patents</em> (telife göre alması daha zor, tam teknik açıklama gerektirir), <em>Copyright</em>, <em>Liability</em> (yazılım kapasitesi hakkında verilen her söz <strong>express warranty</strong> sayılabilir; tüm anlaşmalar yazılı olmalıdır!) ve <em>Piracy</em> (izinsiz kopyalama).</li>
+    <li><strong>BT'de 5 Hukuki-Etik Sorun:</strong> <em>Privacy</em> (kaygan zemin — slippery slope), <em>Digital Ownership</em> (kopyala-yapıştır kolaylığı), <em>Data Gathering</em> (rıza ve gözetim dengesi), <em>Security Liability</em> (güvenlik ile özgürlük/gözetim dengesi) ve <em>Access Costs</em> (<strong>Net Neutrality — Ağ Tarafsızlığı</strong> ve kademeli ücretli erişim tartışması).</li>
+  </ul>
+
+  <div class="box box--example"><span class="box__label">Bilgisayar Etiğinin 10 Emri (Computer Ethics Institute, 1992)</span>
+    <ol>
+      <li>Bilgisayarı başkalarına zarar verecek şekilde kullanma.</li>
+      <li>Başkalarının bilgisayar çalışmalarına müdahale etme.</li>
+      <li>Başkalarının bilgisayar verilerini gizlice gözetleme.</li>
+      <li>Bilgi çalmak için bilgisayar teknolojisini kullanma.</li>
+      <li>Yanlış bilginin (<em>misinformation</em>) yayılmasına katkıda bulunma.</li>
+      <li>Ücretsiz olmayan yazılımları kopyalama veya korsan kopya satın alma.</li>
+      <li>Yetkin olmadan başkalarının bilgisayar kaynaklarını kullanma.</li>
+      <li>Başkasının zihinsel emeğinin ürünü üzerinde sahiplik iddia etme.</li>
+      <li>Bir yazılım geliştirmeden önce yaratacağı toplumsal etkiyi düşün.</li>
+      <li>Bilgisayarları iletişim için kullanırken diğer insanlara saygılı ve nazik ol.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="lsec" id="cybercrimes-and-it-law" data-min="4">
+  <h2>Yaygın Siber Suçlar ve Bilişim Hukuku (IT Law)</h2>
+  <p><strong>Computer Crime (Siber Suç)</strong>, bir bilgisayar veya ağ kullanılarak işlenen tüm yasa dışı eylemleri kapsar. Slaytta öne çıkan temel türler:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Siber Suç Türü</th><th>Tanımı / Ayırt Edici Noktası</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Identity Theft</strong></td><td>Ad, kimlik/SSN, parola, kredi kartı bilgilerini çalıp kurbanın yerine geçmek veya veriyi satmak.</td></tr>
+        <tr><td><strong>Cyberbullying / Cyberstalking</strong></td><td>E-posta, anlık mesaj veya sosyal medyada taciz, sahte bilgi yayma veya istenmeyen paylaşım.</td></tr>
+        <tr><td><strong>Hacking</strong></td><td>Yetkisiz erişim ağır suçtur; buna karşılık izinle zafiyet arayan <em>Ethical Hacking</em> ile izinsiz <em>Malicious Hacking</em> ayrılır.</td></tr>
+        <tr><td><strong>Creating Malware</strong></td><td>Rıza dışı kurulan, ayar/dosya bozan, veriyi izleyen veya sistem sağlığını tehlikeye atan zararlı yazılım.</td></tr>
+        <tr><td><strong>Espionage</strong></td><td>Gizli bilgiyi izin olmadan ele geçirmek veya ifşa etmek.</td></tr>
+        <tr><td><strong>Phishing</strong></td><td>Meşru görünen sahte e-posta/web sayfalarıyla banka ve giriş bilgisi avlamak.</td></tr>
+        <tr><td><strong>Spoofing</strong></td><td>Güvenliği aşmak için başka kişi/program/cihazı taklit etmek (4 yaygın tür: <em>IP</em>, <em>E-mail</em>, <em>Caller ID</em>, <em>Web page spoofing</em>).</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box box--intuition"><span class="box__label">Bilişim Hukuku (IT Law) — "Kâğıtsız Ortam İçin Kâğıt Yasalar"</span>
+    <p><strong>IT Law (Cyberlaw)</strong>, tek başına izole bir hukuk dalı değil; sözleşme, fikri mülkiyet, gizlilik ve veri koruma hukukunun bilişimdeki kesişimidir ("paper laws for a paperless environment"). 5 kapsam alanı (yazılım/veritabanı koruması, bilgi erişim kontrolleri, gizlilik/güvenlik, internet hukuku, e-ticaret) ve <strong>3 büyük etki boyutu</strong> vardır: <strong>Economic</strong> (bilgi yeniden kullanılabilir ve büyüme motorudur), <strong>Social &amp; Personal</strong> (elektronik medyada bilgi hacmi yılda ortalama %1.2 artar) ve <strong>Political</strong> (demokratik katılım, vergi/sosyal güvenlik otomasyonu ve ulusal savunma).</p>
+  </div>
+
+  <div id="nspe-stepper"></div>
+
+  <div class="quiz" id="cse392-l6-q1">
+    <p class="quiz__q">Bir yazılım geliştiricisinin ürünün kapasitesi hakkında müşteriye sözlü olarak verdiği abartılı güvenceler etik ve hukuki sorumluluk (Liability) açısından neden risklidir?</p>
+    <button class="quiz__opt">Sözlü beyanlar hiçbir zaman geçerli olmadığı için yalnızca itibar kaybı yaratır<span class="why">Slayt tam tersini vurgular: ürün hakkında söylenen her söz yazılıymış gibi hukuken geçerli sayılabilir.</span></button>
+    <button class="quiz__opt" data-correct>Ürün hakkında söylenen sözler açık garanti (express warranty) olarak hukuken bağlayıcı olabilir; bu nedenle tüm anlaşmalar yazılı yapılmalıdır<span class="why">Doğru! Slaytta geliştiricinin her sözünün yazılı beyan kadar geçerli olabileceği ve sorumluluğa karşı anlaşmaların yazılı olması gerektiği belirtilir.</span></button>
+    <button class="quiz__opt">Sadece açık kaynak yazılımlarda sorumluluk doğar<span class="why">Express warranty ve liability ticari yazılımlar ile donanım satışlarında doğrudan geçerlidir.</span></button>
+  </div>
+
+  <div class="quiz" id="cse392-l6-q2">
+    <p class="quiz__q">İnternet servis sağlayıcılarının ödeme gücüne göre kademeli erişim (tiered access) sunması yerine internetin herkese açık ve eşit kalmasını savunan ilke hangisidir?</p>
+    <button class="quiz__opt">Spoofing<span class="why">Spoofing güvenlik önlemlerini aşmak için kimlik/adres taklit etmektir.</span></button>
+    <button class="quiz__opt" data-correct>Net Neutrality (Ağ Tarafsızlığı)<span class="why">Doğru! Access Costs başlığı altında Net Neutrality, internetin herkese açık kalması ve erişim maliyetinin girişimcilik ile ifade özgürlüğünü engellememesi ilkesidir.</span></button>
+    <button class="quiz__opt">Ethical Hacking<span class="why">Ethical Hacking sistem sahiplerinin izniyle güvenlik açığı test etmektir.</span></button>
+  </div>
+</section>
+
+</article>
+<script>
+(function(){
+  const rules = ["1. Kamu Güvenliği", "2. Yetkinlik Alanı", "3. Nesnel Beyan", "4. Çıkar Çatışması", "5. Aldatıcı Eylem"];
+  const frames = [
+    { active: 0, tone: "bad", dilemma: "Yöneticin, kritik fren yazılımındaki güvenlik açığına rağmen ürünün bugün yayınlanmasını istiyor.", action: "Kamu güvenliği her şeyin üstündedir: yargın can/mal güvenliğini riske atacak biçimde geçersiz kılınırsa işvereni ve yetkili mercileri bilgilendir.", caption: "<strong>NSPE Kural 1:</strong> Hold paramount the safety, health, and welfare of the public." },
+    { active: 1, tone: "warn", dilemma: "Eğitimin ve deneyimin olmayan bir kriptografi modülünün teknik onay belgesini imzalaman isteniyor.", action: "Yetkin olmadığın veya doğrudan kontrolün altında hazırlanmayan teknik belgelere imza atma.", caption: "<strong>NSPE Kural 2:</strong> Perform services only in areas of competence." },
+    { active: 2, tone: "info", dilemma: "Bir tedarikçi, rakip ürün hakkında kamuoyuna olumsuz teknik rapor yazman için sana ödeme teklif ediyor.", action: "Çıkar grubunun finanse ettiği teknik görüşü, kimin adına konuştuğunu ve çıkar ilişkisini açıkça beyan etmeden yayınlama.", caption: "<strong>NSPE Kural 3:</strong> Issue public statements only in an objective and truthful manner." },
+    { active: 3, tone: "violet", dilemma: "Aynı ihalede hem danışmanlık verdiğin kurumdan hem de yüklenici firmadan ödeme teklifi alıyorsun.", action: "Tüm çıkar çatışmalarını açıkla; ilgili tüm tarafların tam onayı olmadan birden fazla taraftan ücret kabul etme.", caption: "<strong>NSPE Kural 4:</strong> Act for each employer or client as faithful agents or trustees." },
+    { active: 4, tone: "ok", dilemma: "Teklif dosyasında geçmiş projedeki küçük rolünü 'proje mimarı' gibi göstermen öneriliyor.", action: "Niteliklerini veya geçmiş sorumluluklarını asla abartma; sözleşme kazanmak için komisyon veya hediye teklif etme.", caption: "<strong>NSPE Kural 5:</strong> Avoid deceptive acts." }
+  ];
+  const el = document.getElementById("nspe-stepper");
+  if (el && window.Lab) {
+    Lab.stepper(el, {
+      title: "NSPE Etik İkilem Çözücü (5 Uygulama Kuralı)",
+      frames,
+      render(f, idx, stage) {
+        const pills = rules.map((r, i) => {
+          const on = i === f.active;
+          const border = on ? `var(--${f.tone})` : "var(--border-strong)";
+          const bg = on ? `var(--${f.tone}-bg)` : "var(--paper)";
+          return `<div style="padding:8px 12px;border:2px solid ${border};border-radius:10px;background:${bg};font-weight:${on?700:500};color:var(--fg)">${r}</div>`;
+        }).join("");
+        stage.innerHTML = `<div style="display:flex;flex-wrap:wrap;gap:8px;padding:8px 4px">${pills}</div><p class="src" style="margin-top:8px"><strong>İkilem:</strong> ${f.dilemma}<br/><strong>Doğru Mühendis Davranışı:</strong> ${f.action}</p>`;
+      }
+    });
+  }
+})();
+</script>

@@ -1,0 +1,163 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "CSE 392",
+ "slug": "cse-392",
+ "repo": "CSE-392-Seminar",
+ "title": "Seminar",
+ "program": "cse",
+ "year": 3,
+ "lead": "Proje, risk ve değişim yönetimi, girişimcilik, sürdürülebilir kalkınma, mühendisliğin sağlık/çevre/güvenlik etkileri, çağdaş sorunlar, bilişim hukuku, BT etiği ve gRPC teknik semineri.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=project-risk-change-management"
+ },
+ "questions": "exams/questions.json",
+ "parts": [
+  {
+   "id": "vize-konulari",
+   "title": "Vize konuları",
+   "note": "Proje/risk/değişim yönetimi, girişimcilik, sürdürülebilir kalkınma ve mühendisliğin toplumsal etkileri",
+   "exam": "vize",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "project-risk-change-management",
+     "file": "lessons/project-risk-change-management.html",
+     "title": "Proje, Risk ve Değişim Yönetimi",
+     "lecture": "Konu 1",
+     "min": 18,
+     "desc": "5 proje yaşam döngüsü aşaması, 10 bilgi alanı, Risk = Threat × Vulnerability × Consequence, 4 risk stratejisi ve ITSM değişim sınıfları."
+    },
+    {
+     "kind": "lesson",
+     "slug": "entrepreneurship-sustainable-development",
+     "file": "lessons/entrepreneurship-sustainable-development.html",
+     "title": "Girişimcilik ve Sürdürülebilir Kalkınma",
+     "lecture": "Konu 2",
+     "min": 18,
+     "desc": "İşletme paydaşları, yönetim fonksiyonları, KOBİ avantajları, inovasyon, sürdürülebilir kalkınmanın 4 boyutu ve BM 17 SDG."
+    },
+    {
+     "kind": "lesson",
+     "slug": "effects-of-engineering-applications",
+     "file": "lessons/effects-of-engineering-applications.html",
+     "title": "Mühendislik Uygulamalarının Etkileri",
+     "lecture": "Konu 3",
+     "min": 15,
+     "desc": "Sağlık (AI, MHRS, HES), çevre ve Green Computing, e-atık tehditleri, bilgi güvenliği (CIA üçlüsü), biyometri ve KVKK."
+    }
+   ]
+  },
+  {
+   "id": "final-konulari",
+   "title": "Final konuları",
+   "note": "Çağın mühendislik sorunları, bilgisayar güvenliğinde hukuki konular ve BT etik ilkeleri",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "contemporary-engineering-issues",
+     "file": "lessons/contemporary-engineering-issues.html",
+     "title": "Çağın Mühendislik Alanına Yansıyan Sorunlar",
+     "lecture": "Konu 4",
+     "min": 14,
+     "desc": "Sürekli bilgi güncelleme, veri ihlalleri, standart ve iletişim eksikliği, yetenek açığı, dijital izolasyon ve YZ etik sorumluluğu."
+    },
+    {
+     "kind": "lesson",
+     "slug": "legal-issues-computer-security",
+     "file": "lessons/legal-issues-computer-security.html",
+     "title": "Bilgisayar Güvenliğinde Hukuki Konular",
+     "lecture": "Konu 5",
+     "min": 18,
+     "desc": "Copyright, Patent, Trade Secret, tersine mühendislik, Tort/Contract hukuku, Work for Hire, Non-compete ve bilgisayar suçları."
+    },
+    {
+     "kind": "lesson",
+     "slug": "ethical-principles-in-it",
+     "file": "lessons/ethical-principles-in-it.html",
+     "title": "Bilişim Teknolojilerinde Etik İlkeler",
+     "lecture": "Konu 6",
+     "min": 18,
+     "desc": "Etik vs. ahlak, NSPE Etik Kodu, Bilgisayar Etiğinin 10 Emri, siber suç türleri ve Bilişim Hukukunun ekonomik/toplumsal/politik boyutları."
+    }
+   ]
+  },
+  {
+   "id": "teknik-seminer",
+   "title": "Teknik seminer örneği",
+   "note": "Öğrenci seminer projesi: mikroservislerde gRPC (Protobuf / HTTP 2) vs. REST (JSON) kıyaslaması",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "grpc-seminar-case-study",
+     "file": "lessons/grpc-seminar-case-study.html",
+     "title": "gRPC Teknik Semineri: REST vs. gRPC Benchmark",
+     "lecture": "Seminer",
+     "min": 14,
+     "desc": "data.proto sözleşmesi, 4 adımlı gRPC iş akışı, Node.js & Python servis mimarisi ve deneysel gecikme karşılaştırması."
+    }
+   ]
+  },
+  {
+   "id": "soru-bankasi",
+   "title": "Alıştırma soruları",
+   "note": "Konu 1–6 slaytları ve gRPC teknik semineri kavram kontrol soru bankası",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Tüm alıştırma soruları",
+     "hash": "alistirma",
+     "count": 16
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "group": "Vize Slaytları",
+   "title": "Konu 1 — Project Management, Risk Management and Change Management",
+   "file": "resources/slides/midterm/01-project-risk-change-management.pdf"
+  },
+  {
+   "group": "Vize Slaytları",
+   "title": "Konu 2 — Entrepreneurship and Sustainable Development",
+   "file": "resources/slides/midterm/02-entrepreneurship-sustainable-development.pdf"
+  },
+  {
+   "group": "Vize Slaytları",
+   "title": "Konu 3 — The Effects of Engineering Applications",
+   "file": "resources/slides/midterm/03-effects-of-engineering-applications.pdf"
+  },
+  {
+   "group": "Final Slaytları",
+   "title": "Konu 4 — Issues Reflected to the Engineering Field of the Age",
+   "file": "resources/slides/final/04-contemporary-engineering-issues.pdf"
+  },
+  {
+   "group": "Final Slaytları",
+   "title": "Konu 5 — Legal Issues in Computer Security",
+   "file": "resources/slides/final/05-legal-issues-computer-security.pdf"
+  },
+  {
+   "group": "Final Slaytları",
+   "title": "Konu 6 — Ethical Principles in IT",
+   "file": "resources/slides/final/06-ethical-principles-in-it.pdf"
+  }
+ ],
+ "assignments": [
+  {
+   "title": "gRPC Seminer Sunumu (PDF)",
+   "file": "assignments/grpc-presentation/docs/presentation.pdf"
+  },
+  {
+   "title": "REST vs. gRPC Benchmark Dokümantasyonu",
+   "file": "assignments/grpc-presentation/bencmark/README.md"
+  },
+  {
+   "title": "Protobuf Servis Sözleşmesi (data.proto)",
+   "file": "assignments/grpc-presentation/protos/data.proto"
+  }
+ ]
+}

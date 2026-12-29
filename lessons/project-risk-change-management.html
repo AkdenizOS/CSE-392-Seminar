@@ -1,0 +1,158 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--vize">Vize</span>
+    <span class="src">Konu 1 · <a href="https://github.com/AkdenizOS/CSE-392-Seminar/blob/main/resources/slides/midterm/01-project-risk-change-management.pdf" target="_blank" rel="noopener noreferrer">Hoca slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Proje, Risk ve Değişim Yönetimi</h1>
+  <p class="lead">IT proje yaşam döngüsünün 5 aşaması, bilgi alanları, klasik risk denklemi ($\text{Threat} \times \text{Vulnerability} \times \text{Consequence}$), 4 risk stratejisi ve ITSM değişim sınıfları.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="pm-lifecycle" data-min="5">
+  <h2>IT Proje Yönetimi ve 5 Aşamalı Yaşam Döngüsü</h2>
+  <p><strong>IT Project Management (BT Proje Yönetimi)</strong>, bir kurumun belirli bilişim hedeflerini tamamlamak için planlama, organize etme ve sorumluluk dağılımı yapma sürecidir. Yazılım geliştirme, donanım kurulumu, ağ yükseltmeleri, bulut/sanallaştırma geçişleri ve iş analitiği projelerinin tamamı bu kapsama girer.</p>
+
+  <div class="box box--rule"><span class="box__label">Proje Yönetimi Yaşam Döngüsü (Project Management Life Cycle)</span>
+    <ol>
+      <li><strong>Initiation (Başlatma):</strong> Projenin amacı, ihtiyacı veya problemi tanımlanır. Proje yöneticisi atanır ve <strong>Project Charter</strong> (proje beratı) oluşturulur.</li>
+      <li><strong>Planning (Planlama):</strong> Proje yöneticisi ve ekip, başarıya ulaşmak için gerekli adımları planlar. Planlama <em>yinelemeli (iterative)</em> bir süreçtir; proje boyunca tekrar tekrar güncellenir.</li>
+      <li><strong>Execution (Yürütme):</strong> Ekip proje planını uygulayarak çıktıları (<em>deliverables</em>) üretir. Gerekirse yürütme sırasında yeniden planlamaya dönülür.</li>
+      <li><strong>Monitoring and Controlling (İzleme ve Kontrol):</strong> Zaman, maliyet, kapsam, kalite ve risk sürekli izlenir; hedeflerden sapma varsa müdahale edilir.</li>
+      <li><strong>Closing (Kapanış):</strong> Her fazın ve tüm projenin sonunda tüm işin tamamlandığı onaylanır ve sahiplik proje ekibinden <strong>operasyonlara (operations)</strong> devredilir.</li>
+    </ol>
+  </div>
+
+  <h3>Proje Yönetimi Bilgi Alanları (Knowledge Areas)</h3>
+  <p>Ders slaytı 10 bilgi alanından söz eder ve proje yöneticisinin günlük pratiğindeki temel alanları özetler (PMBOK çerçevesindeki 10. alan olan <em>Resource/Human Resource Management</em> ile birlikte bütünleşir):</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Bilgi Alanı</th><th>Temel Görevi</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Scope (Kapsam)</strong></td><td>Kapsamı tanımlar, yetkisiz değişikliklerden korur ve paydaş onayını alır.</td></tr>
+        <tr><td><strong>Schedule (Zaman Çizelgesi)</strong></td><td>Çalışma saatlerini, kilometre taşlarını (<em>milestones</em>) ve teslim tarihini belirler.</td></tr>
+        <tr><td><strong>Cost (Maliyet)</strong></td><td>Maliyetleri tahmin ederek bütçe atanmasını sağlar.</td></tr>
+        <tr><td><strong>Quality (Kalite)</strong></td><td>Kalite ölçütlerini belirler; <em>Quality Assurance</em> süreci yönlendirir, <em>Quality Control</em> çıktıyı denetler.</td></tr>
+        <tr><td><strong>Communications (İletişim)</strong></td><td>Kimin, hangi bilgiye, ne zaman ve hangi kanalla ulaşacağını planlar.</td></tr>
+        <tr><td><strong>Risk (Risk)</strong></td><td>Tehdit ve fırsatları tanımlar, olasılık–etki skoru çıkarır ve yanıt planlar.</td></tr>
+        <tr><td><strong>Procurement (Tedarik)</strong></td><td>Dış alım sözleşme türünü, yönetimini ve kapanışını düzenler (çoğu zaman merkezi satın alma birimine devredilir).</td></tr>
+        <tr><td><strong>Stakeholder (Paydaş)</strong></td><td>Projede çıkarı olan tüm grupları tanımlar, sürece dahil eder ve endişelerini yönetir.</td></tr>
+        <tr><td><strong>Integration (Entegrasyon)</strong></td><td>Diğer tüm bilgi alanları arasındaki etkileşimleri ve bağımlılıkları koordine eder.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box box--trap"><span class="box__label">Sınav Tuzağı · Quality Assurance vs. Quality Control</span>
+    <p><strong>Quality Assurance (QA)</strong> politika ve süreçlerle proje çalışmasına <em>yön verir</em> (önleyici); <strong>Quality Control (QC)</strong> ise üretilen işi <em>denetleyerek</em> kalitenin gerçekten sağlandığını doğrular (tespit edici).</p>
+  </div>
+</section>
+
+<section class="lsec" id="risk-equation" data-min="4">
+  <h2>Risk Yönetimi ve Klasik Risk Denklemi</h2>
+  <p><strong>IT Risk Management</strong>, veriler korunmadığında ortaya çıkabilecek tehditleri, zafiyetleri ve sonuçları azaltmak için bir kurumun benimsediği politika, prosedür ve teknolojilerin bütünüdür. Slayttaki klasik risk denklemi üç çarpanı bir araya getirir:</p>
+
+  $$\text{Risk} = \text{Threat} \times \text{Vulnerability} \times \text{Consequence}$$
+
+  <ul>
+    <li><strong>Threat (Tehdit):</strong> BT risk yönetiminde doğası gereği hep vardır; kurumlar tedarikçilerin bile belirli düzeyde tehdit barındırabileceğini varsayar.</li>
+    <li><strong>Vulnerability (Zafiyet / Açık):</strong> Koruma programındaki boşluklardır. Yalnızca hangi açıkların bulunduğunu değil, bu açıkların <em>nasıl istismar edilebileceğini</em> de anlamak gerekir.</li>
+    <li><strong>Consequence (Sonuç / Zarar):</strong> Bir siber saldırının kuruma vereceği hasardır. Korunan bilginin değeri — örneğin fikri mülkiyet, fiyatlandırma verisi veya yasal koruma zorunluluğu taşıyan <strong>PII (Personally Identifiable Information)</strong> — bu çarpanı belirler.</li>
+  </ul>
+
+  <div class="box box--intuition"><span class="box__label">Sezgi · Kasa mı, Açık Ağ mı?</span>
+    <p>Gizli bir belgeyi güvenlik görevlileriyle korunan kilitli bir binadaki kasaya koyduğunda zafiyet ($\text{Vulnerability}$) çok düşüktür. Aynı belgeyi kurumun tüm verilerinin durduğu açık bir ağda çevrimiçi sakladığında tehdit değişmese bile zafiyet katlanır ve toplam risk dramatik biçimde büyür.</p>
+  </div>
+</section>
+
+<section class="lsec" id="risk-process-strategies" data-min="5">
+  <h2>5 Adımlı Risk Süreci, 4 Strateji ve İyi Uygulamalar</h2>
+  <p>Risk yönetimi tek seferlik bir form değil, proje boyunca yaşayan 5 adımlı bir döngüdür:</p>
+  <ol>
+    <li><strong>Identify the Risk:</strong> Riskin nerede ve ne zaman doğabileceğini ekipçe belirleyip olası etkilerini belgelemek.</li>
+    <li><strong>Analyze the Risk:</strong> Etkinin büyük, küçük veya minimal olup olmadığını ve projeyi nasıl etkileyeceğini incelemek.</li>
+    <li><strong>Evaluate and Rank the Risk:</strong> Gerçekleşme olasılığı ($P$) ile etki büyüklüğünü ($I$) değerlendirip riskleri önceliklendirmek ($\text{Risk Score} = P \times I$).</li>
+    <li><strong>Respond to the Risk:</strong> Yüksek öncelikli riskler için önleyici (<em>preventive</em>) ve acil durum (<em>contingency</em>) planlarıyla müdahale etmek.</li>
+    <li><strong>Monitor and Review the Risk:</strong> Uygulanan önlemlerin ilerlemesini takip etmek; hiçbir riskin gözden kaçmadığından emin olmak.</li>
+  </ol>
+
+  <h3>4 Temel Risk Yönetimi Stratejisi</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Strateji</th><th>Slayttaki Adı</th><th>Ne Yapar?</th><th>Dikkat Edilecek Nokta</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Avoidance</strong></td><td>Apply Safeguards</td><td>Riski her ne pahasına olursa olsun tamamen önler.</td><td>Riskle birlikte olası getiri ve fırsattan da vazgeçilmiş olur.</td></tr>
+        <tr><td><strong>Transference</strong></td><td>Transfer the Risk</td><td>Riski başka bir tarafa (sigorta, dış kaynak, iş ortağı) aktarır.</td><td>Risk yok olmaz; mali/operasyonel sorumluluğu yeniden dağıtılır.</td></tr>
+        <tr><td><strong>Mitigation</strong></td><td>Reduce the Impact</td><td>Süreç, ekip ve yöntemlerle riskin etkisini/olasılığını düşürür.</td><td>Küçük değişiklikler bile belirli bir süreç ve planla yapılmalıdır.</td></tr>
+        <tr><td><strong>Acceptance</strong></td><td>Accept the Risk</td><td>Riskin varlığını bilerek kabul eder, gerçekleşirse o an müdahale eder.</td><td>Kaçınılmaz veya önleme maliyeti yüksek düşük risklerde mantıklıdır.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box box--example"><span class="box__label">6 İyi Uygulama (Best Practices for Risk Management)</span>
+    <p><strong>1) Evaluate Early &amp; Often</strong> ("Risk never sleeps") · <strong>2) Lead from the Top</strong> (olumlu risk kültürü) · <strong>3) Communications</strong> (açık iletişim kanalı) · <strong>4) Strong Policies</strong> (net roller ve süreklilik planı) · <strong>5) Involve Stakeholders</strong> (paydaş bakış açısı) · <strong>6) Get Signoffs</strong> (her aşamada yazılı onay).</p>
+  </div>
+</section>
+
+<section class="lsec" id="change-management" data-min="4">
+  <h2>IT Change Management: Değişim Sınıfları ve Incident–Problem–Change</h2>
+  <p><strong>IT Change Management</strong>, BT altyapısındaki değişiklik taleplerini (<em>change requests</em>) isteme, önceliklendirme, yetkilendirme, onaylama, takvimleme ve kesintiyi en aza indirerek uygulama sürecidir (ITSM). Değişimi hızlandırır, izlenebilir kılar, paydaş iletişimini şeffaflaştırır, hata durumunda geri izlemeyi (<em>trace</em>) kolaylaştırır ve maliyet tahminini iyileştirir.</p>
+
+  <div class="box box--rule"><span class="box__label">3 Değişim Sınıfı</span>
+    <ul>
+      <li><strong>Standard Changes:</strong> Uygulama süreci ve riskleri baştan bilinen, yerleşik politikalara göre yönetilen rutin değişiklikler (ör. yeni yazıcı veya dizüstü bilgisayara yazılım kurulumu).</li>
+      <li><strong>Normal Changes:</strong> Onay sürecinden geçmesi gereken değişiklikler. Yüksek riskliyse <strong>CAB (Change Advisory Board)</strong> karar verir (ör. yeni projeyi canlıya alma veya yeni sunucu ekleme).</li>
+      <li><strong>Emergency Changes:</strong> Mümkün olan en kısa sürede uygulanması zorunlu acil değişiklikler (ör. güvenlik ihlalini kapatmak için tüm iş istasyonlarına acil yama geçmek).</li>
+    </ul>
+  </div>
+
+  <div id="itsm-stepper"></div>
+
+  <div class="quiz" id="cse392-l1-q1">
+    <p class="quiz__q">Bir BT ekibi, mevcut bir güvenlik açığını (vulnerability) kapatmak için iş istasyonlarına acil yama uygulamak zorundadır. Bu işlem hangi değişim sınıfına girer?</p>
+    <button class="quiz__opt">Standard Change<span class="why">Standard Change riski ve adımları önceden bilinen rutin işlerdir (ör. yazıcı kurulumu); acil güvenlik ihlali değildir.</span></button>
+    <button class="quiz__opt">Normal Change<span class="why">Normal Change standart onay/CAB takviminden geçer; güvenlik ihlali gibi acil durumları beklemez.</span></button>
+    <button class="quiz__opt" data-correct>Emergency Change<span class="why">Doğru! Güvenlik açığını kapatmak için çok sayıda iş istasyonuna acil yama geçmek slaytın doğrudan Emergency Change örneğidir.</span></button>
+    <button class="quiz__opt">Risk Acceptance<span class="why">Risk Acceptance hiçbir önlem almadan riski kabullenmektir; yama uygulamak ise acil müdahaledir.</span></button>
+  </div>
+
+  <div class="quiz" id="cse392-l1-q2">
+    <p class="quiz__q">Risk yönetiminde "Apply Safeguards (Avoidance)" stratejisinin slaytta vurgulanan temel dezavantajı nedir?</p>
+    <button class="quiz__opt">Sigorta şirketine prim ödenmesini zorunlu kılması<span class="why">Sigorta poliçesi Avoidance değil, Transference (Transfer the Risk) stratejisidir.</span></button>
+    <button class="quiz__opt" data-correct>Riskten tamamen kaçınırken onunla ilişkili olası getiri ve fırsatların da kaybedilmesi<span class="why">Doğru! Riski sıfırlamak adına bir projeden veya özellikten tamamen vazgeçmek, o adımın getireceği potansiyel kazancı da ortadan kaldırır.</span></button>
+    <button class="quiz__opt">Paydaş onayına izin vermemesi<span class="why">Tam tersine, iyi uygulamalar tüm stratejilerde paydaş onayı (sign-off) alınmasını önerir.</span></button>
+  </div>
+</section>
+
+</article>
+<script>
+(function(){
+  const steps = ["Incident", "Problem", "Change (CAB)", "Resolution"];
+  const frames = [
+    { cur: 0, badge: "Olay · Incident", tone: "warn", detail: "2. kattaki yazıcı çıktı vermiyor — 1. tekil kesinti kaydı açıldı.", caption: "<strong>1. Tekil Olay (Incident):</strong> Bir servisin beklenildiği gibi çalışmadığı tek bir olaydır (ör. açılmayan laptop veya yanıt vermeyen yazıcı)." },
+    { cur: 1, badge: "Sorun · Problem", tone: "bad", detail: "Öğle arasından sonra aynı yazıcı için 20+ incident birikti → kök neden: arızalı yazıcı donanımı.", caption: "<strong>2. Tekrarlayan Sorun (Problem):</strong> Aynı altyapı bileşeninden gelen 20+ incident bir araya gelerek tek bir <em>Problem</em> kaydı oluşturur." },
+    { cur: 2, badge: "Değişim · Change", tone: "info", detail: "Bozuk yazıcıyı yeni modelle değiştirmek için Change Request açıldı; risk/maliyet değerlendirildi.", caption: "<strong>3. Değişim Talebi (Change):</strong> Altyapıyı iyileştirmek ve kesintiyi en aza indirmek için resmi değişim süreci başlatılır (rutinse Standard, yüksek riskliyse Normal + CAB)." },
+    { cur: 3, badge: "Kapanış · Operations", tone: "ok", detail: "Yeni yazıcı devreye alındı, izlenebilir kayıt kapatıldı ve servis normale döndü.", caption: "<strong>4. Kalıcı Çözüm:</strong> Değişim kontrollü biçimde uygulandığı için hem tekrarlayan incident'lar biter hem de olası sorunda geri izleme (trace) mümkün olur." }
+  ];
+  const el = document.getElementById("itsm-stepper");
+  if (el && window.Lab) {
+    Lab.stepper(el, {
+      title: "ITSM Akışı: Incident → Problem → Change (Slayttaki Yazıcı Örneği)",
+      frames,
+      render(f, idx, stage) {
+        const nodes = steps.map((s, i) => {
+          const active = i === f.cur;
+          const done = i < f.cur;
+          const border = active ? `var(--${f.tone})` : (done ? "var(--ok)" : "var(--border-strong)");
+          const bg = active ? `var(--${f.tone}-bg)` : (done ? "var(--ok-bg)" : "var(--paper)");
+          return `<div style="padding:10px 14px;border:2px solid ${border};border-radius:10px;background:${bg};font-weight:${active?700:500};color:var(--fg)">${i + 1}. ${s}</div>`;
+        }).join('<span style="color:var(--fg-subtle);font-weight:700">→</span>');
+        stage.innerHTML = `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 4px">${nodes}</div><p class="src" style="margin-top:8px"><strong>${f.badge}:</strong> ${f.detail}</p>`;
+      }
+    });
+  }
+})();
+</script>

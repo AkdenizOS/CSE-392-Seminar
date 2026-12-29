@@ -1,0 +1,135 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final</span>
+    <span class="src">Konu 5 · <a href="https://github.com/AkdenizOS/CSE-392-Seminar/blob/main/resources/slides/final/05-legal-issues-computer-security.pdf" target="_blank" rel="noopener noreferrer">Hoca slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Bilgisayar Güvenliğinde Hukuki Konular</h1>
+  <p class="lead">Program ve veriyi koruma (Copyright, Patent, Trade Secret, Trademark), bilginin 5 özelliği, hukuk sistemleri, çalışan–işveren hakları, yazılım hatalarında hak arama ve bilgisayar suçları.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="ip-protection" data-min="5">
+  <h2>Programları ve Veriyi Koruma: Copyright, Patent, Trade Secret, Trademark</h2>
+  <p>Yazılım ve dijital varlıklar tek bir hukuki mekanizmayla korunmaz; her koruma türü farklı bir katmanı hedefler:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Koruma Türü</th><th>Neyi Korur?</th><th>Kritik Kural &amp; Sınır</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Copyright (Telif Hakkı)</strong></td><td>Yaratıcı bir eserin <em>ifadesini (artifacts)</em>; fikrin kendisini değil.</td><td><strong>Fair use</strong> akademik araştırma/eğitim için kopyalamaya izin verir; eser kamuya açılır; ilk satıştan (<em>first sale</em>) kâr edilir. Kodu satmak ihlaldir, ama <strong>aynı algoritmayı baştan kodlamak</strong> telif sınırları içindedir.</td></tr>
+        <tr><td><strong>Patent</strong></td><td>Somut buluşları ve giderek daha fazla yeni teknikleri / <em>algoritmaları</em>.</td><td>Tasarım veya ham fikri değil somut buluşu korur; patent sahibi <strong>tüm ihlallere karşı</strong> harekete geçmek zorundadır.</td></tr>
+        <tr><td><strong>Trade Secret (Ticari Sır)</strong></td><td>Şirkete rekabet avantajı sağlayan <em>gizli</em> iş/yazılım bilgisi.</td><td>Gizli kalması şarttır! Çalıştırılabilir dosya (<em>executable</em>) dağıtılıp tasarım gizlenebilir. Ancak yasal olan <strong>reverse engineering</strong> (decompiler/disassembler veya çıktı inceleme) ile tasarım çözülürse koruma kaybolur.</td></tr>
+        <tr><td><strong>Trademark (Ticari Marka)</strong></td><td>Domain adları, URL'ler, şirket/ürün adları ve ticari semboller.</td><td>Kayıtlı sahibine ayırt edici işaretler üzerinde münhasır kullanım hakkı tanır.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box box--trap"><span class="box__label">Sınav Tuzağı · Tersine Mühendislik ve Ticari Sır</span>
+    <p>Bir kişi ticari sırrı <em>yasadışı yollarla</em> (ör. çalarak) ele geçirirse sahibi kârı, zararı, gelir kaybını ve hukuk masraflarını tazmin edebilir. Buna karşılık bir yazılımın çıktısını incelemek ya da nesne kodunu decompiler ile analiz etmek (<strong>reverse engineering</strong>) yasal bir faaliyettir ve tasarım çözüldüğü anda ticari sır koruması ortadan kalkar.</p>
+  </div>
+</section>
+
+<section class="lsec" id="info-and-legal-system" data-min="4">
+  <h2>Bir Nesne Olarak Bilgi ve Hukuk Sistemi</h2>
+  <p>Fiziksel mülkiyet kuralları bilgiye birebir uygulanamaz; çünkü bilgi beş ayırt edici özelliğe sahiptir:</p>
+  <ol>
+    <li><strong>Tükenmez (Not Depletable):</strong> Bilgi, içinde bulunduğu fiziksel ortamdan bağımsız bir değere sahiptir.</li>
+    <li><strong>Kopyalanabilir (Can Be Replicated):</strong> Aslını eksiltmeden çoğaltılabilir.</li>
+    <li><strong>Marjinal Maliyeti Çok Düşüktür (Minimal Marginal Cost):</strong> Bir birim daha üretmenin ek maliyeti neredeyse sıfırdır ($MC \approx 0$).</li>
+    <li><strong>Değeri Çoğunlukla Zamana Bağlıdır (Time Dependent):</strong> Örneğin borsa verisi saniyeler içinde değer kaybedebilir.</li>
+    <li><strong>Soyut Biçimde Aktarılır (Transferred Intangibly):</strong> Fiziksel nesne teslimi gerekmeden ağ üzerinden iletilir.</li>
+  </ol>
+
+  <div class="box box--rule"><span class="box__label">Hukuk Sisteminin 4 Temel Dalı</span>
+    <ul>
+      <li><strong>Criminal Law (Ceza Hukuku):</strong> Topluma karşı işlenen haksız eylemleri (suçları) konu alır.</li>
+      <li><strong>Civil Law (Medeni / Özel Hukuk):</strong> Bir bireye veya şirkete verilen zararı konu alır.</li>
+      <li><strong>Tort Law (Haksız Fiil Hukuku):</strong> Bir yasa ihlalinden veya sözleşme ihlalinden doğmayan, ancak birikmiş mahkeme emsallerine (<em>precedents</em>) aykırı düşen zararları düzenler; yazılı kanundan çok mahkeme kararlarıyla gelişir.</li>
+      <li><strong>Contract Law (Sözleşme Hukuku):</strong> İki taraf arasındaki anlaşmadır ve mutlaka <strong>3 unsur</strong> içerir: <strong>Offer (Teklif)</strong>, <strong>Acceptance (Kabul)</strong> ve <strong>Consideration (Bedel / Karşılık)</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lsec" id="employee-employer-rights" data-min="4">
+  <h2>Çalışan–İşveren Hakları ve Yazılım Hatalarında Hak Arama</h2>
+  <p>İş sözleşmeleri (<em>employment contracts</em>) çalışanın ürettiği yazılım ve buluşlar üzerindeki hakları netleştirir:</p>
+  <ul>
+    <li><strong>Patent Sahipliği:</strong> Patent başvurusunu kimin yaptığı belirleyicidir; çalışan buluşun patentini işverenin almasına izin verirse patent ve haklar işverene geçer.</li>
+    <li><strong>Telif ve Work for Hire:</strong> Normalde yazar (programcı) eserin sahibi sayılır. Ancak <strong>Work for Hire</strong> düzeninde çalışanın ürettiği yazılımın yaratıcısı ve sahibi doğrudan <em>işverendir</em>. Alternatifi <strong>Licensed Software</strong> modelidir: programcı mülkiyeti elinde tutar, işverene kullanım lisansı verir.</li>
+    <li><strong>Trade Secret Sahipliği:</strong> Şirketin iş sırları geliştirildiği anda şirkete aittir.</li>
+    <li><strong>Non-compete Agreement (Rekabet Etmeme Anlaşması):</strong> Çalışanın işten ayrıldıktan sonra belirli bir süre aynı alanda rakip olarak çalışmamasını öngören sözleşme maddesi.</li>
+  </ul>
+
+  <div class="box box--example"><span class="box__label">Yazılım Hatalarında Hak Arama (Redress for Software Failures)</span>
+    <ul>
+      <li><strong>I Want a Refund:</strong> Hatalı yazılım makul süre içinde iade edilip ücret iadesi alınabilmelidir.</li>
+      <li><strong>I Want It to Be Good:</strong> Ürün amaçlanan kullanım için işlevsel olmalıdır; çalışmayan yazılım kullanılamaz demektir.</li>
+      <li><strong>Reporting Software Flaws (Zafiyet Bildirimi):</strong> Açıkların bildirilmesi üreticiyi yama çıkarmaya teşvik eder, ancak zaman baskısı altında acele yama üretmek hatanın eksiksiz giderilmesini zorlaştırabilir.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lsec" id="computer-crime" data-min="5">
+  <h2>Bilgisayar Suçları: Delil, Tanımlama, Kovuşturma ve Yakalama Zorlukları</h2>
+  <p>Bilgisayar suçları hukukun en az netleşmiş alanlarından biridir. <strong>Rules of Property</strong> (izinsiz yazılım kopyalama hırsızlık, yetkisiz erişim suçtur), <strong>Rules of Evidence</strong> (sistem yöneticisinin sürekli üretildiğini doğruladığı log çıktıları geçerli delildir; <strong>Forensic Analysis</strong> disk, log, kod ve uçucu bellek <em>volatile memory</em> kalıntılarını inceler) ve <strong>Value of Data</strong> (dijital verinin değeri gönüllü bir alıcının ödeyeceği tutardır) bu alanın üç temel direğidir.</p>
+
+  <div class="box box--intuition"><span class="box__label">Bir Bilgisayar Suçta 3 Farklı Rol Oynayabilir</span>
+    <p>Aynı bilgisayar bir suçun <strong>subject</strong>'i (saldırı aracı), <strong>object</strong>'i (saldırıya uğrayan hedef) veya <strong>medium</strong>'u (Trojan horse ya da sahte giriş ekranıyla suç işleme ortamı) olabilir. Üstelik robotlardan otomobillere, saatlerden tıbbi cihazlara kadar her şeyde bilgisayar bulunduğu için yasa koyucular "bilgisayar" kavramını bile kesin sınırlarla tanımlamakta zorlanır.</p>
+  </div>
+
+  <ul>
+    <li><strong>Neden Tanımlaması Zor?</strong> Yasaların hazırlanma hızı bilişim teknolojisinin hızına yetişemez; bilgisayarın rolü çok yönlüdür.</li>
+    <li><strong>Neden Kovuşturması (Prosecute) Zor? (5 Neden):</strong> <em>Lack of understanding</em> (teknik kavrayış eksikliği), <em>Lack of physical evidence</em> (fiziksel delil yokluğu), <em>Lack of political impact</em>, <em>Complexity of case</em> (davanın karmaşıklığı), <em>Age of defendant</em> (sanığın yaşı).</li>
+    <li><strong>Neden Suçluları Yakalamak Zor? (2 Ana Neden):</strong> (1) <strong>Çok uluslu yapı</strong> (suç sınır aşar ama uluslararası tek bir ceza yasası yoktur, ulusal/yerel düzeyde takip edilir), (2) <strong>Ağ karmaşıklığı</strong> (saldırı çok sayıda ara adımdan geçer, her adım ayrı yasal süreç gerektirir).</li>
+  </ul>
+
+  <div id="legal-stepper"></div>
+
+  <div class="quiz" id="cse392-l5-q1">
+    <p class="quiz__q">Bir şirketin web sitesi alan adı (domain name) ve logosu hangi fikri mülkiyet mekanizmasıyla korunur?</p>
+    <button class="quiz__opt">Trade Secret<span class="why">Ticari sır kamuya kapalı bilgiyi korur; alan adı ve logo ise kamuya açık tanıtıcı işaretlerdir.</span></button>
+    <button class="quiz__opt">Patent<span class="why">Patent somut buluşları ve yeni teknik algoritmaları korur; marka ve alan adlarını değil.</span></button>
+    <button class="quiz__opt" data-correct>Trademark (Ticari Marka)<span class="why">Doğru! Slaytta domain names, URLs, şirket/ürün adları ve ticari sembollerin Trademark ile korunduğu belirtilir.</span></button>
+    <button class="quiz__opt">Tort Law<span class="why">Tort Law haksız fiil emsal hukukudur, alan adı tescil mekanizması değildir.</span></button>
+  </div>
+
+  <div class="quiz" id="cse392-l5-q2">
+    <p class="quiz__q">Bir programcının geliştirdiği yazılımın tam mülkiyetini elinde tutup işverene yalnızca kullanım hakkı tanıdığı sözleşme modeli hangisidir?</p>
+    <button class="quiz__opt">Work for Hire<span class="why">Work for Hire modelinde mülkiyet ve telif hakkı doğrudan işverene aittir.</span></button>
+    <button class="quiz__opt" data-correct>Licensed Software<span class="why">Doğru! Licensed Software, Work for Hire modelinin alternatifidir; geliştirici tüm mülkiyeti elinde tutar.</span></button>
+    <button class="quiz__opt">Non-compete Agreement<span class="why">Non-compete, işten ayrılma sonrası aynı sektörde rekabeti sınırlayan sözleşme maddesidir.</span></button>
+  </div>
+</section>
+
+</article>
+<script>
+(function(){
+  const cats = ["Copyright", "Patent", "Trade Secret", "Trademark", "Work for Hire"];
+  const frames = [
+    { active: 0, tone: "info", caseTxt: "Rakip yazılımın kaynak kodunu birebir kopyalayıp satmak vs. aynı algoritmayı sıfırdan yazmak.", verdict: "Birebir kopyalama Copyright ihlalidir; algoritmayı sıfırdan yeniden yazmak telif sınırları içindedir.", caption: "<strong>Senaryo 1 · Copyright:</strong> Telif hakkı fikrin kendisini değil, kodun somut ifadesini ve çoğaltılmasını korur." },
+    { active: 1, tone: "violet", caseTxt: "Özgün bir sıkıştırma tekniği/algoritması geliştirip tekel koruması talep etmek.", verdict: "Patent başvurusu gerekir; buluş kamuya açıklanır ve hak sahibi tüm ihlallere karşı harekete geçmelidir.", caption: "<strong>Senaryo 2 · Patent:</strong> Yeni bir algoritma veya somut buluş patentlenebilir; gizli tutulmaz, kamuya açıklanır." },
+    { active: 2, tone: "warn", caseTxt: "Yalnızca derlenmiş executable dağıtarak algoritmayı gizlemek, ancak rakibin decompiler ile çözmesi.", verdict: "Tersine mühendislik yasaldır; tasarım çözüldüğünde Trade Secret koruması sona erer.", caption: "<strong>Senaryo 3 · Trade Secret:</strong> Çalınma durumunda tazminat alınabilir ama yasal tersine mühendislikte koruma biter." },
+    { active: 3, tone: "ok", caseTxt: "Şirket ürününe ait alan adı (URL) ve ayırt edici ürün sembolünü korumak.", verdict: "Trademark tescili, kayıtlı sahibe bu işaretler üzerinde münhasır kullanım hakkı verir.", caption: "<strong>Senaryo 4 · Trademark:</strong> Domain adları, URL'ler ve ticari semboller marka hukuku kapsamındadır." },
+    { active: 4, tone: "bad", caseTxt: "Şirkette maaşlı programcı olarak mesai içinde geliştirilen modülün telif sahipliği.", verdict: "Work for Hire sözleşmesi varsa yaratıcı ve sahip işverendir; geliştiricinin mülkiyeti koruması için Licensed Software anlaşması gerekir.", caption: "<strong>Senaryo 5 · Çalışan &amp; İşveren:</strong> İş sözleşmesi telif, patent ve rekabet etmeme sınırlarını belirler." }
+  ];
+  const el = document.getElementById("legal-stepper");
+  if (el && window.Lab) {
+    Lab.stepper(el, {
+      title: "Fikri Mülkiyet & Sözleşme Karar Adımlayıcısı",
+      frames,
+      render(f, idx, stage) {
+        const pills = cats.map((c, i) => {
+          const on = i === f.active;
+          const border = on ? `var(--${f.tone})` : "var(--border-strong)";
+          const bg = on ? `var(--${f.tone}-bg)` : "var(--paper)";
+          return `<div style="padding:8px 12px;border:2px solid ${border};border-radius:10px;background:${bg};font-weight:${on?700:500};color:var(--fg)">${c}</div>`;
+        }).join("");
+        stage.innerHTML = `<div style="display:flex;flex-wrap:wrap;gap:8px;padding:8px 4px">${pills}</div><p class="src" style="margin-top:8px"><strong>Vaka:</strong> ${f.caseTxt}<br/><strong>Hukuki Sonuç:</strong> ${f.verdict}</p>`;
+      }
+    });
+  }
+})();
+</script>

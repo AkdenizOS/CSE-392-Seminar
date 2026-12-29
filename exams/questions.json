@@ -1,0 +1,373 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/questions.schema.json",
+ "version": 2,
+ "groups": [
+  {
+   "id": "alistirma",
+   "title": "Alıştırma Soruları (Konu 1–6 & gRPC)",
+   "note": "CSE 392 resmi ders slaytları ve gRPC seminer projesinden üretilmiş kavram kontrol soruları (çıkmış sınav değildir)",
+   "exam": "practice",
+   "primary": true
+  }
+ ],
+ "topics": [
+  {
+   "id": "project-risk-change-management",
+   "title": "1 · Proje, Risk ve Değişim Yönetimi",
+   "lesson": "project-risk-change-management"
+  },
+  {
+   "id": "entrepreneurship-sustainable-development",
+   "title": "2 · Girişimcilik ve Sürdürülebilir Kalkınma",
+   "lesson": "entrepreneurship-sustainable-development"
+  },
+  {
+   "id": "effects-of-engineering-applications",
+   "title": "3 · Mühendislik Uygulamalarının Etkileri",
+   "lesson": "effects-of-engineering-applications"
+  },
+  {
+   "id": "contemporary-engineering-issues",
+   "title": "4 · Çağın Mühendislik Sorunları",
+   "lesson": "contemporary-engineering-issues"
+  },
+  {
+   "id": "legal-issues-computer-security",
+   "title": "5 · Bilgisayar Güvenliğinde Hukuki Konular",
+   "lesson": "legal-issues-computer-security"
+  },
+  {
+   "id": "ethical-principles-in-it",
+   "title": "6 · Bilişim Teknolojilerinde Etik İlkeler",
+   "lesson": "ethical-principles-in-it"
+  },
+  {
+   "id": "grpc-seminar-case-study",
+   "title": "7 · gRPC Teknik Semineri",
+   "lesson": "grpc-seminar-case-study"
+  }
+ ],
+ "papers": [],
+ "questions": [
+  {
+   "id": "cse392-p01",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "project-risk-change-management"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "IT proje yönetimi yaşam döngüsünde proje yöneticisinin atandığı ve proje beratının (Project Charter) oluşturulduğu aşama hangisidir?",
+   "options": [
+    "Initiation (Başlatma)",
+    "Planning (Planlama)",
+    "Execution (Yürütme)",
+    "Monitoring and Controlling (İzleme ve Kontrol)"
+   ],
+   "answer": 0,
+   "why": "Initiation aşamasında projenin hedefi, ihtiyacı veya problemi tanımlanır; proje yöneticisi atanır ve Project Charter oluşturulur.",
+   "ref": "Alıştırma · CSE 392 Konu 1 slaytları"
+  },
+  {
+   "id": "cse392-p02",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "project-risk-change-management"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Bir şirketin siber riski sigorta poliçesi veya dış kaynak (outsource) yoluyla başka bir kuruma devretmesi hangi risk yönetimi stratejisidir?",
+   "options": [
+    "Avoidance (Apply Safeguards)",
+    "Transference (Transfer the Risk)",
+    "Mitigation (Reduce the Impact)",
+    "Acceptance (Accept the Risk)"
+   ],
+   "answer": 1,
+   "why": "Riski bir dış kuruma, iş ortağına veya sigorta poliçesine devretmek Transference (Transfer the Risk) stratejisidir.",
+   "ref": "Alıştırma · CSE 392 Konu 1 slaytları"
+  },
+  {
+   "id": "cse392-p03",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "project-risk-change-management"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "İkinci kattaki yazıcının çalışmaması hakkında öğle arasından sonra 20'den fazla arıza kaydı gelmesi, ITSM kavramlarıyla nasıl sınıflandırılır?",
+   "options": [
+    "Her kayıt bir Change, toplamı bir Emergency Change'dir",
+    "Her arıza kaydı bir Incident, tekrarlayan bu olayların toplamı ise bir Problem'dir",
+    "Tüm kayıtlar tek bir Standard Change olarak kapatılır",
+    "Yalnızca ilk kayıt Problem, diğerleri Risk olarak kaydedilir"
+   ],
+   "answer": 1,
+   "why": "Slayttaki örnekte tekil kesintiler Incident, aynı kök nedenden tekrarlayan 20+ incident ise Problem oluşturur; yazıcıyı yenisiyle değiştirmek için de Change başlatılır.",
+   "ref": "Alıştırma · CSE 392 Konu 1 slaytları"
+  },
+  {
+   "id": "cse392-p04",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "entrepreneurship-sustainable-development"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Aşağıdakilerden hangisi KOBİ'lerin (SME) avantajlarından biri DEĞİLDİR?",
+   "options": [
+    "Daha az bürokrasi ve müşteriye yakınlık",
+    "Düşük potansiyelli niş pazarlarda çalışabilme",
+    "Büyük ölçekli tedarik sayesinde çok düşük birim üretim maliyeti",
+    "Tüketici tercihlerine göre üretim ve pazarlamada esneklik"
+   ],
+   "answer": 2,
+   "why": "KOBİ'ler düşük miktarda tedarik yaptıkları için yüksek üretim maliyetine sahiptir; bu bir avantaj değil dezavantajdır.",
+   "ref": "Alıştırma · CSE 392 Konu 2 slaytları"
+  },
+  {
+   "id": "cse392-p05",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "entrepreneurship-sustainable-development"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Geleneksel mühendislik ile sürdürülebilir mühendislik (Sustainable Engineering) arasındaki farkı en doğru özetleyen eşleştirme hangisidir?",
+   "options": [
+    "Geleneksel yalnızca küresel bağlamı; sürdürülebilir yalnızca yerel kullanıcıyı dikkate alır",
+    "Geleneksel nesneye ve anlık çözüme odaklanırken; sürdürülebilir sistemi, küresel bağlamı, teknik olmayan konuları ve uzun vadeli çözümü bütünleştirir",
+    "Sürdürülebilir mühendislik etik ve politik konuların tamamen başka uzmanlara bırakılmasını savunur",
+    "Geleneksel mühendislik her zaman 17 SDG hedefini zorunlu kılar"
+   ],
+   "answer": 1,
+   "why": "Sürdürülebilir mühendislik nesne yerine sistemi, anlık çözüm yerine kalıcı çözümü, yerel bağlam yerine gezegeni dikkate alır ve diğer disiplinlerle iş birliği yapar.",
+   "ref": "Alıştırma · CSE 392 Konu 2 slaytları"
+  },
+  {
+   "id": "cse392-p06",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "effects-of-engineering-applications"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Bilgisayar teknolojilerinin çevre üzerinde oluşturduğu üç temel tehdit grubu slaytlarında nasıl sınıflandırılmıştır?",
+   "options": [
+    "Manufacturing (üretim), Electrical strain (elektrik tüketimi) ve Disposal (atık/bertaraf)",
+    "Phishing, Spoofing ve Malware",
+    "Initiation, Planning ve Closing",
+    "Reduce, Reuse ve Recycle"
+   ],
+   "answer": 0,
+   "why": "Elektronik üretimi (hammadde ve enerji), milyarlarca cihazın eşzamanlı elektrik tüketimi (electrical strain) ve kullanım dışı cihazların toksik atıkları (disposal) üç temel tehdittir.",
+   "ref": "Alıştırma · CSE 392 Konu 3 slaytları"
+  },
+  {
+   "id": "cse392-p07",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "effects-of-engineering-applications"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Bilgi güvenliğinin (Information Security) temelini oluşturan CIA üçlüsü hangi üç kavramı ifade eder?",
+   "options": [
+    "Control, Integration, Audit",
+    "Confidentiality, Integrity, Availability",
+    "Copyright, Identity, Access",
+    "Compliance, Incident, Authentication"
+   ],
+   "answer": 1,
+   "why": "CIA triad; Confidentiality (Gizlilik), Integrity (Bütünlük) ve Availability (Erişilebilirlik) ilkelerinden oluşur.",
+   "ref": "Alıştırma · CSE 392 Konu 3 slaytları"
+  },
+  {
+   "id": "cse392-p08",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "contemporary-engineering-issues"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Mühendislikte iyi tanımlanmış standartların eksikliği (Lack of Well-defined Standardization) doğrudan hangi risklere yol açar?",
+   "options": [
+    "Mühendislerin kendi keyfi yöntemlerini kullanması sonucu güvenlik kaygıları ve performans sorunları",
+    "Tüm yazılımların otomatik olarak açık kaynağa dönüşmesi",
+    "Nitelikli mühendis açığının tamamen ortadan kalkması",
+    "Bilgi güncelleme ihtiyacının sona ermesi"
+   ],
+   "answer": 0,
+   "why": "Açık ve anlaşılır standartlar yoksa mühendisler kendi yöntemlerini uygular; bu da tutarsız mimari, güvenlik açıkları ve performans sorunları doğurur.",
+   "ref": "Alıştırma · CSE 392 Konu 4 slaytları"
+  },
+  {
+   "id": "cse392-p09",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "contemporary-engineering-issues"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Dijital çağda insanların yüz yüze iletişim yerine ağırlıklı olarak dijital cihazlar üzerinden sosyalleşmesinin mühendislik ekiplerine yansıyan temel olumsuz etkisi nedir?",
+   "options": [
+    "Sürüm güncellemelerinin gereksiz hale gelmesi",
+    "İzolasyona yol açarak iş birliği yerine bireysel çalışmaya itmesi (Teamwork Shortage)",
+    "Patent başvurularının hızlanması",
+    "Donanım maliyetlerinin sıfırlanması"
+   ],
+   "answer": 1,
+   "why": "Slaytta belirtildiği gibi dijital cihaz odaklı iletişim izolasyonu artırabilir ve çalışanları ekip iş birliği yerine bireysel çalışmaya itebilir.",
+   "ref": "Alıştırma · CSE 392 Konu 4 slaytları"
+  },
+  {
+   "id": "cse392-p10",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "legal-issues-computer-security"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Bir geliştiricinin mevcut bir yazılımın kodunu birebir kopyalamadan aynı algoritmayı kendi başına sıfırdan yeniden yazması (reimplementing) telif hakkı (Copyright) açısından nasıl değerlendirilir?",
+   "options": [
+    "Her koşulda telif ihlalidir çünkü telif hakkı algoritmanın fikrini korur",
+    "Telif hakkı sınırları içindedir; çünkü telif hakkı fikrin kendisini değil, kodun somut ifadesini/kopyasını korur",
+    "Otomatik olarak ticari sır (Trade Secret) ihlali sayılır",
+    "Yalnızca ticari marka (Trademark) tescili varsa serbesttir"
+   ],
+   "answer": 1,
+   "why": "Copyright fikirleri değil yaratıcı ifadeyi (artifacts) korur. Yazılımın bir kopyasını izinsiz satmak ihlaldir, ancak aynı algoritmayı baştan kodlamak telif hakkı sınırları içindedir.",
+   "ref": "Alıştırma · CSE 392 Konu 5 slaytları"
+  },
+  {
+   "id": "cse392-p11",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "legal-issues-computer-security"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Bir yazılımın ticari sır (Trade Secret) koruması aşağıdaki durumların hangisinde yasal olarak ortadan kalkar?",
+   "options": [
+    "Yazılımın çalıştırılabilir (executable) sürümü satıldığında",
+    "Başka bir kişinin yazılımın çıktısını inceleyerek veya tersine mühendislik (reverse engineering) ile tasarımını çözmesi durumunda",
+    "Şirket çalışanları ile gizlilik sözleşmesi imzalandığında",
+    "Yazılım bir veritabanına bağlandığında"
+   ],
+   "answer": 1,
+   "why": "Tersine mühendislik (decompiler/disassembler veya çıktı analizi) yasal bir faaliyettir ve tasarım çözüldüğünde ticari sırrın gizliliği bittiği için koruma da ortadan kalkar.",
+   "ref": "Alıştırma · CSE 392 Konu 5 slaytları"
+  },
+  {
+   "id": "cse392-p12",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "legal-issues-computer-security"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Sözleşme hukukuna (Contract Law) göre geçerli bir sözleşmede bulunması gereken üç temel unsur hangisidir?",
+   "options": [
+    "Offer (teklif), Acceptance (kabul) ve Consideration (bedel/karşılık)",
+    "Threat, Vulnerability ve Consequence",
+    "Copyright, Patent ve Trademark",
+    "Subject, Object ve Medium"
+   ],
+   "answer": 0,
+   "why": "Slayta göre bir sözleşme (contract) mutlaka üç unsur içerir: offer (teklif), acceptance (kabul) ve consideration (karşılık/edim).",
+   "ref": "Alıştırma · CSE 392 Konu 5 slaytları"
+  },
+  {
+   "id": "cse392-p13",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "ethical-principles-in-it"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "NSPE Mühendislik Etik Kodu'nun 1 numaralı genel kuralına göre mühendislerin her şeyin üstünde tutması gereken birincil yükümlülük nedir?",
+   "options": [
+    "İşverenin kısa vadeli kârlılığını en üst düzeye çıkarmak",
+    "Kamunun güvenliğini, sağlığını ve refahını (safety, health, and welfare of the public) her şeyin üstünde tutmak",
+    "Yalnızca en yeni programlama dillerini kullanmak",
+    "Rakiplerin teknik hatalarını kamuoyuna duyurmak"
+   ],
+   "answer": 1,
+   "why": "NSPE Etik Kodu'nun birinci genel kuralı 'Hold paramount the safety, health, and welfare of the public' ilkesidir; mühendisin yargısı can veya mal güvenliğini tehlikeye atacak biçimde geçersiz kılınırsa yetkili mercileri bilgilendirmesi gerekir.",
+   "ref": "Alıştırma · CSE 392 Konu 6 slaytları"
+  },
+  {
+   "id": "cse392-p14",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "ethical-principles-in-it"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Meşru bir kurumdan geliyormuş gibi görünen sahte e-posta veya web sayfalarıyla kullanıcıların banka/giriş bilgilerini ele geçirme yöntemi hangisidir?",
+   "options": [
+    "Phishing (Oltalama)",
+    "Net Neutrality",
+    "Work for Hire",
+    "Cradle-to-Cradle"
+   ],
+   "answer": 0,
+   "why": "Phishing, güvenilir görünen sahte e-posta veya web sayfaları üzerinden kullanıcıların kredi kartı, banka veya oturum bilgilerini toplamaya yönelik siber suçtur.",
+   "ref": "Alıştırma · CSE 392 Konu 6 slaytları"
+  },
+  {
+   "id": "cse392-p15",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "grpc-seminar-case-study"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "CSE 392 gRPC seminer projesinde servisler arası veri aktarımında gRPC'nin REST'e kıyasla daha hızlı olmasını sağlayan iki temel teknik bileşen hangisidir?",
+   "options": [
+    "Protocol Buffers (ikili serileştirme) ve HTTP/2",
+    "XML formatı ve FTP protokolü",
+    "Plain-text JSON ve SMTP",
+    "Manuel soket programlama ve Telnet"
+   ],
+   "answer": 0,
+   "why": "gRPC, metin tabanlı JSON yerine kompakt ikili Protocol Buffers (Protobuf) serileştirmesi ve çoklama destekli HTTP/2 kullanarak ağ darboğazını azaltır.",
+   "ref": "Alıştırma · CSE 392 gRPC seminer sunumu"
+  },
+  {
+   "id": "cse392-p16",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "grpc-seminar-case-study"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Repodaki gRPC iş akışı (gRPC Workflow) diyagramına göre bir servis sözleşmesinden çalışan istemci/sunucu koduna geçiş sırası nasıldır?",
+   "options": [
+    "Implement Server → Define Proto → Run Benchmark → Compile",
+    "Define (ProtoBuf) → Compile (protoc) → Generate Codes (dile özel) → Implement Server & Client",
+    "Generate Codes → Delete Proto → Implement JSON → Compile",
+    "Compile → Define Proto → Implement → Generate Codes"
+   ],
+   "answer": 1,
+   "why": "gRPC iş akışı 4 adımdan oluşur: (1) .proto dosyasında şema tanımlama, (2) protoc derleyicisi ile derleme, (3) hedef diller için stub/kod üretme, (4) sunucu ve istemci uygulamasını yazma.",
+   "ref": "Alıştırma · CSE 392 gRPC seminer sunumu"
+  }
+ ]
+}

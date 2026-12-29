@@ -1,0 +1,114 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip">Seminer · Proje</span>
+    <span class="src">Teknik Seminer · <a href="https://github.com/AkdenizOS/CSE-392-Seminar/blob/main/assignments/grpc-presentation/docs/presentation.pdf" target="_blank" rel="noopener noreferrer">Sunum (PDF) ↗</a> · <a href="https://github.com/AkdenizOS/CSE-392-Seminar/tree/main/assignments/grpc-presentation" target="_blank" rel="noopener noreferrer">Kaynak Kod ↗</a></span>
+  </div>
+  <h1>gRPC Teknik Semineri: REST vs. gRPC Benchmark</h1>
+  <p class="lead">Repodaki öğrenci seminer projesinden hareketle mikroservislerde ağ darboğazı, Protocol Buffers (<code>data.proto</code>), HTTP/2 ve Node.js–Python REST vs. gRPC performans kıyaslaması.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="microservice-bottleneck" data-min="4">
+  <h2>Mikroservislerde Ağ Darboğazı: Neden gRPC?</h2>
+  <p>Mikroservis mimarisinde onlarca servis birbiriyle sürekli veri alışverişi yapar. Metin tabanlı <strong>JSON</strong> yüklerinin <strong>HTTP/1.1</strong> üzerinden tekrar tekrar serileştirilip gönderilmesi, servisler büyüdükçe ağ darboğazına (<em>network bottleneck</em>) dönüşebilir.</p>
+
+  <div class="box box--intuition"><span class="box__label">Tek Bir Veri Kaydı: JSON vs. Protobuf</span>
+    <p>Seminer deneyinde servisler arasında dolaşan tek bir ölçüm kaydı JSON formatında <code>{"time": 1683485985492, "value": 38.39912033969115, "available": true}</code> biçiminde her kayıtta alan adlarını (<code>"time"</code>, <code>"value"</code>, <code>"available"</code>) metin olarak tekrar eder. <strong>gRPC (Remote Procedure Call)</strong> ise üç temel güç sunar:</p>
+    <ul>
+      <li><strong>Dil ve platform bağımsızlığı (Language &amp; platform agnostic):</strong> Python istemci, Node.js sunucuyla doğrudan tip güvenli çağrı yapabilir.</li>
+      <li><strong>Protocol Buffers (Protobuf):</strong> Alan adları yerine sayısal etiketlerle ($1, 2, 3$) kompakt ikili (<em>binary</em>) serileştirme yapar.</li>
+      <li><strong>HTTP/2:</strong> Tek TCP bağlantısı üzerinde çoklama (<em>multiplexing</em>) ve başlık sıkıştırması ile gecikmeyi düşürür.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lsec" id="proto-and-workflow" data-min="3">
+  <h2><code>data.proto</code> Sözleşmesi ve 4 Adımlı gRPC İş Akışı</h2>
+  <p>Repodaki <code>assignments/grpc-presentation/protos/data.proto</code> dosyası servis sözleşmesini tek bir yerde tanımlar:</p>
+
+<pre><code>syntax = "proto3";
+
+service DataService {
+    rpc QueryData(DataRequest) returns (DataResponse);
+}
+
+message DataRequest  { int64 n = 1; }
+message DataResponse { repeated DataEntry value = 1; }
+message DataEntry    { int64 time = 1; double value = 2; bool available = 3; }</code></pre>
+
+  <div class="box box--rule"><span class="box__label">4 Adımlı gRPC İş Akışı (gRPC Workflow)</span>
+    <ol>
+      <li><strong>Define:</strong> Veri mesajlarını ve RPC metotlarını <code>.proto</code> şemasında tanımla.</li>
+      <li><strong>Compile:</strong> Şemayı <code>protoc</code> derleyicisinden geçir.</li>
+      <li><strong>Generate Codes:</strong> Java, Kotlin, Go, Python veya Node.js için istemci/sunucu taslak kodlarını (ör. <code>data_pb2.py</code>, <code>data_pb2_grpc.py</code>) otomatik üret.</li>
+      <li><strong>Implement:</strong> Üretilen arayüzlere sunucu iş mantığını (<code>node-service/index.js</code>) ve istemci çağrısını (<code>python-service/main.py</code>) bağla.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="lsec" id="benchmark-architecture" data-min="4">
+  <h2>Deney Mimarisi ve Ölçüm Sonuçları</h2>
+  <p>Seminer projesindeki deney düzeneği üç bileşenden oluşur: <code>bencmark/main.py</code> ölçüm betiği, <code>python-service</code> (Flask, port <code>5000</code>) ve <code>node-service</code> (Express REST port <code>3000</code> &amp; gRPC port <code>3001</code>).</p>
+
+  <p>Ölçüm betiği $i = 10, 20, 30, \dots, 10n$ değerleri için hem <code>/rest/{i}</code> hem de <code>/grpc/{i}</code> uçlarını çağırır. Python servisi ise her $i$ isteği için Node servisine $k = 1, 2, \dots, i$ boyunca $i$ adet ardışık çağrı yapar; yani tek bir $i$ ölçümünde taşınan toplam <code>DataEntry</code> sayısı şöyledir:</p>
+
+  $$\sum_{k=1}^{i} k = \frac{i(i+1)}{2}$$
+
+  <div class="box box--example"><span class="box__label">Repodaki Benchmark Gözlemi (<code>benchmark-100.png</code> &amp; <code>presentation.pdf</code>)</span>
+    <p>Veri hacmi $i = 1000$ noktasına çıktığında REST API yanıt süresi yaklaşık <strong>5.7 saniyeye</strong> ulaşırken, aynı veriyi taşıyan gRPC API yaklaşık <strong>2.4 saniye</strong> civarında kalarak <strong>2 kattan fazla</strong> hız avantajı göstermiştir.</p>
+  </div>
+
+  <div class="box box--trap"><span class="box__label">Benchmark Tasarım Notu · Adil Karşılaştırma</span>
+    <p><code>python-service/main.py</code> içinde her <code>/grpc/&lt;n&gt;</code> isteğinde yeni kanal açılması ve sonunda <code>MessageToDict</code> ile JSON'a çevrilmesi gRPC lehine olmayan ekstra bir yüktür; buna rağmen ikili Protobuf + HTTP/2 farkı veri hacmi büyüdükçe belirgin biçimde öne çıkar.</p>
+  </div>
+</section>
+
+<section class="lsec" id="grpc-flow-stepper-sec" data-min="3">
+  <h2>Canlı İzleme: <code>n = 3</code> İçin REST vs. gRPC İstek Akışı</h2>
+  <p>Sunumdaki sekans diyagramını adım adım izleyerek istemci → Python servisi → Node servisi arasındaki veri akışını karşılaştır:</p>
+  <div id="grpc-stepper"></div>
+
+  <div class="quiz" id="cse392-l7-q1">
+    <p class="quiz__q">Repodaki <code>data.proto</code> dosyasında <code>repeated DataEntry value = 1;</code> tanımındaki <code>1</code> sayısı neyi ifade eder?</p>
+    <button class="quiz__opt">Dizide en fazla 1 eleman bulunabileceğini<span class="why"><code>repeated</code> sınırsız sayıda eleman taşıyan liste anlamına gelir; 1 eleman sayısı değildir.</span></button>
+    <button class="quiz__opt" data-correct>Protobuf ikili kodlamasında bu alanı tanımlayan benzersiz alan numarasını (field tag)<span class="why">Doğru! Protobuf ağ üzerinden uzun alan adları yerine bu sayısal etiketleri göndererek yük boyutunu küçültür.</span></button>
+    <button class="quiz__opt">HTTP/1.1 protokol sürümünü<span class="why">Alan numarası Protobuf şema etiketidir, HTTP sürümüyle ilgisi yoktur.</span></button>
+  </div>
+
+  <div class="quiz" id="cse392-l7-q2">
+    <p class="quiz__q">Aynı mikroservis deneyinde <code>i = 1000</code> noktasında gRPC'nin REST'ten iki kattan fazla hızlı çıkmasının başlıca nedeni nedir?</p>
+    <button class="quiz__opt">gRPC'nin yalnızca aynı programlama dilinde çalışan servisler arasında kullanılabilmesi<span class="why">Tam tersine, deneyde Python istemci ile Node.js sunucu farklı dillerde haberleşir; gRPC dil bağımsızdır.</span></button>
+    <button class="quiz__opt" data-correct>İkili Protocol Buffers serileştirmesi ve HTTP/2 protokolünün metin tabanlı JSON + HTTP/1.1 ek yükünü azaltması<span class="why">Doğru! Kompakt ikili çerçeveleme ve HTTP/2 veri büyüdükçe ağ ve ayrıştırma süresini belirgin şekilde düşürür.</span></button>
+    <button class="quiz__opt">gRPC'nin veriyi hiç doğrulamadan eksik göndermesi<span class="why">gRPC, .proto şemasıyla sıkı tip denetimi yapar ve aynı veriyi eksiksiz taşır.</span></button>
+  </div>
+</section>
+
+</article>
+<script>
+(function(){
+  const nodes = ["Benchmark Client", "Python Flask (:5000)", "Node.js (:3000 / :3001)"];
+  const frames = [
+    { active: 0, tone: "info", proto: "GET /grpc/3 ve GET /rest/3", payload: "n = 3 (toplam 1 + 2 + 3 = 6 DataEntry)", caption: "<strong>1. İstemci İsteği:</strong> <code>bencmark/main.py</code> ölçüm süresini başlatır ve Python servisine <code>n = 3</code> parametresiyle istek atar." },
+    { active: 1, tone: "violet", proto: "DataRequest(n=1), (n=2), (n=3)", payload: "REST: 3 ayrı HTTP/1.1 GET · gRPC: QueryData() stub çağrıları", caption: "<strong>2. Servisler Arası Çağrı:</strong> Python servisi <code>k = 1..3</code> için Node servisini art arda çağırır." },
+    { active: 2, tone: "warn", proto: "genDataArray(k) → DataResponse", payload: "JSON: anahtar adları tekrarlı metin · Protobuf: etiketli ikili akış", caption: "<strong>3. Serileştirme &amp; Yanıt:</strong> Node.js rastgele <code>{time, value, available}</code> dizisini üretir; REST JSON metni, gRPC ikili Protobuf döndürür." },
+    { active: 0, tone: "ok", proto: "Ölçüm Kaydı (i = 10..1000)", payload: "i = 1000: REST ≈ 5.7 s · gRPC ≈ 2.4 s", caption: "<strong>4. Benchmark Sonucu:</strong> Veri miktarı büyüdükçe ikili Protobuf + HTTP/2 kullanan gRPC ile REST arasındaki süre farkı hızla açılır." }
+  ];
+  const el = document.getElementById("grpc-stepper");
+  if (el && window.Lab) {
+    Lab.stepper(el, {
+      title: "REST vs. gRPC İstek Akışı (assignments/grpc-presentation)",
+      frames,
+      render(f, idx, stage) {
+        const boxes = nodes.map((n, i) => {
+          const on = i === f.active;
+          const border = on ? `var(--${f.tone})` : "var(--border-strong)";
+          const bg = on ? `var(--${f.tone}-bg)` : "var(--paper)";
+          return `<div style="padding:10px 14px;border:2px solid ${border};border-radius:10px;background:${bg};font-weight:${on?700:500};color:var(--fg)">${n}</div>`;
+        }).join('<span style="color:var(--fg-subtle);font-weight:700">⇄</span>');
+        stage.innerHTML = `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 4px">${boxes}</div><p class="src" style="margin-top:8px"><strong>Çağrı:</strong> <code>${f.proto}</code><br/><strong>Yük / Sonuç:</strong> ${f.payload}</p>`;
+      }
+    });
+  }
+})();
+</script>

@@ -1,0 +1,115 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final</span>
+    <span class="src">Konu 4 · <a href="https://github.com/AkdenizOS/CSE-392-Seminar/blob/main/resources/slides/final/04-contemporary-engineering-issues.pdf" target="_blank" rel="noopener noreferrer">Hoca slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Çağın Mühendislik Alanına Yansıyan Sorunlar</h1>
+  <p class="lead">Teknolojik hızın mühendislik pratiğine yansıttığı 8 temel sorun: sürekli bilgi güncelleme, gizlilik/ihlal, iletişim ve standart eksikliği, yetenek açığı, siber suç, takım çalışması ve yapay zekâ etik sorumluluğu.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="knowledge-and-standards" data-min="4">
+  <h2>Sürekli Bilgi Güncelleme ve Standart Eksikliği</h2>
+  <p>Günümüzde neredeyse her gün yeni bir platform, framework, öğrenme ortamı, programlama dili veya kütüphane ortaya çıkıyor. Bu hız iki yapısal baskı oluşturur:</p>
+  <ul>
+    <li><strong>Constant Updating of Knowledge:</strong> Araçlar ve yazılımlar hızla eskidiği (<em>outdated</em>) için mühendis yalnızca sürümleri güncellemekle kalmamalı, yeni teknolojilere hızla adapte olarak becerilerini sürekli tazelemelidir.</li>
+    <li><strong>Lack of Well-defined Standardization:</strong> Bilgisayar mühendisliğinde kullanılan yöntem ve standartlar açık ve anlaşılır olmalıdır. Standartlar net tanımlanmadığında her mühendis kendi yöntemini uygular; bu da doğrudan <strong>güvenlik kaygılarına</strong> ve <strong>performans sorunlarına</strong> yol açar.</li>
+  </ul>
+
+  <div class="box box--intuition"><span class="box__label">Sezgi · Neden "Herkes Kendi Yolundan Gitsin" Çalışmaz?</span>
+    <p>Kodlama standardı, hata yönetimi veya kimlik doğrulama kuralı net olmayan bir projede aynı API'nin bir ucu girdi doğrulaması yaparken diğer ucu atlayabilir. Standart, yaratıcılığı kısıtlamak değil; güvenlik ve performansı öngörülebilir kılmaktır.</p>
+  </div>
+</section>
+
+<section class="lsec" id="privacy-crime-breaches" data-min="4">
+  <h2>Gizlilik Sorunları, Güvenlik İhlalleri ve Artan Bilgisayar Suçları</h2>
+  <p>Dijital çağda bireylere ve kurumlara ait devasa miktarda veri toplanıp saklanıyor. Veri bir kez bilgisayara girdiğinde son derece kolay kopyalanabilir ve aktarılabilir; tek bir ihlal, kişisel ve kurumsal sırların suçluların, rakiplerin veya düşman aktörlerin eline geçmesi anlamına gelir.</p>
+
+  <div class="box box--rule"><span class="box__label">Katmanlı Güvenlik İlkesi (Keeping Each Layer Secure)</span>
+    <p>Neredeyse her web uygulaması veya yazılım ciddi zafiyetler barındırabilir. Saldırganlar tek bir zayıf noktadan sisteme sızabildiği için <strong>yazılımın her katmanını ayrı ayrı güvende tutmak</strong> zorunludur.</p>
+  </div>
+
+  <p><strong>Increase in Computer Crime (Bilgisayar Suçlarındaki Artış):</strong> İnternet üç özelliği nedeniyle kötü niyetli aktörler için verimli bir alan haline gelmiştir:</p>
+  <ol>
+    <li><strong>Uluslararası doğası (international nature),</strong></li>
+    <li><strong>Geniş ölçeği (vast scale),</strong></li>
+    <li><strong>Göreli anonimliği (relative anonymity).</strong></li>
+  </ol>
+  <p>Örneğin <em>yetkisiz bilgisayar erişimi (unauthorized computer entry)</em> aynı anda üç ihlal barındırır: <strong>mülkiyet ihlali</strong>, <strong>gizlilik ihlali</strong> ve <strong>bilgisayar sisteminin kendisinin tehlikeye atılması</strong>.</p>
+</section>
+
+<section class="lsec" id="communication-teamwork-talent" data-min="3">
+  <h2>İletişim, Takım Çalışması ve Nitelikli Personel Açığı</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Sorun Alanı</th><th>Mühendislik Projesine Yansıması</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Lack of Communication</strong></td><td>İşlerin yavaş ilerlemesine, yanlış veya yetersiz sonuçlar üretilmesine yol açar.</td></tr>
+        <tr><td><strong>Skill &amp; Staff Shortage</strong></td><td>Mühendislik dünyanın en çok talep gören alanlarındandır; sektör yaygın bir nitelikli mühendis ve beceri açığıyla mücadele etmektedir.</td></tr>
+        <tr><td><strong>Teamwork Shortage</strong></td><td>Dijital cihazlar üzerinden sosyalleşmenin artması izolasyonu tetikler; çalışanları deneyim paylaşımı sağlayan ekip çalışması yerine bireysel çalışmaya iter.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box box--trap"><span class="box__label">Dikkat · Takım Çalışması Neden Vazgeçilmez?</span>
+    <p>Ekip olarak çalışmak, mühendislerin birbirinin deneyim ve bilgisinden yararlanmasını sağlar. Dijital araçlarla sürekli çevrimiçi olmak tek başına gerçek iş birliği anlamına gelmez; izolasyon kod kalitesini ve proje hızını düşürür.</p>
+  </div>
+</section>
+
+<section class="lsec" id="ai-ethical-responsibility" data-min="3">
+  <h2>Yapay Zekâ ve Etik Sorumluluk İkilemi</h2>
+  <p>Teknolojik ilerleme, eskiden insanların yaptığı pek çok işi bilgisayar ve makinelere devretmektedir. Bunun en güncel örneği, insan zekâsının bileşenlerini makinelerle simüle etmeyi amaçlayan <strong>Yapay Zekâ (Artificial Intelligence)</strong> sistemleridir. Ancak yapay zekâ ne kadar merkezi bir güç haline gelirse gelsin özünde bir <strong>mühendislik ürünüdür</strong>.</p>
+
+  <div class="box box--example"><span class="box__label">Temel Etik İkilem (Slayttaki Soru)</span>
+    <p><em>"Yapay zekâ tarafından verilen etik dışı bir kararın sonuçlarından kim sorumludur: Yapay zekânın kendisi mi, yoksa onun karar mekanizmasını tasarlayıp programlayan mühendis mi?"</em></p>
+  </div>
+
+  <div id="issues-stepper"></div>
+
+  <div class="quiz" id="cse392-l4-q1">
+    <p class="quiz__q">Slayta göre internetin kötü niyetli aktörler için bilgisayar suçlarına elverişli (fertile zone) hale gelmesini sağlayan üç özellik hangisidir?</p>
+    <button class="quiz__opt" data-correct>Uluslararası doğası, geniş ölçeği ve göreli anonimliği<span class="why">Doğru! İnternetin sınır aşan yapısı, devasa ölçeği ve göreli anonimliği suçluların tespitini ve önlenmesini zorlaştırır.</span></button>
+    <button class="quiz__opt">Düşük elektrik tüketimi, açık kaynak kodu ve yerel ağlar<span class="why">Bunlar internetin siber suçlara zemin hazırlayan özellikleri arasında sayılmamıştır.</span></button>
+    <button class="quiz__opt">Kâğıt kullanımı, standart fazlalığı ve yüz yüze iletişim<span class="why">Tam tersine, çağdaş sorunlar standart eksikliği ve dijital izolasyondan kaynaklanır.</span></button>
+  </div>
+
+  <div class="quiz" id="cse392-l4-q2">
+    <p class="quiz__q">Bir sisteme yetkisiz giriş (unauthorized computer entry) slayta göre aynı anda hangi boyutları ihlal eder?</p>
+    <button class="quiz__opt">Yalnızca donanım garantisini<span class="why">Yetkisiz erişim basit bir garanti sorunu değil, çok boyutlu bir suçtur.</span></button>
+    <button class="quiz__opt" data-correct>Hem mülkiyet hem gizlilik ihlali içerir ve bilgisayar sisteminin kendisini tehlikeye atar<span class="why">Doğru! Slaytta yetkisiz erişimin property + privacy ihlali olduğu ve sistemi doğrudan riske attığı vurgulanır.</span></button>
+    <button class="quiz__opt">Yalnızca yazılım lisans ücretini<span class="why">Lisans/korsanlık ayrı bir konudur; yetkisiz giriş sistem güvenliği ve gizliliğe doğrudan saldırıdır.</span></button>
+  </div>
+</section>
+
+</article>
+<script>
+(function(){
+  const chain = ["Eski Bağımlılık", "Standart Eksikliği", "İletişim Kopukluğu", "Güvenlik İhlali", "Etik Sorumluluk"];
+  const frames = [
+    { cur: 0, tone: "warn", desc: "Ekip hızla değişen framework sürümünü güncelleyemedi; bilinen bir açık projede kaldı.", caption: "<strong>1. Bilgi &amp; Sürüm Güncelleme:</strong> Araçlar hızla eskidiği için güncel kalmamak ilk kırılma noktasını oluşturur." },
+    { cur: 1, tone: "warn", desc: "Net kodlama ve güvenlik standardı olmadığı için her geliştirici kendi doğrulama yöntemini yazdı.", caption: "<strong>2. Standart Eksikliği:</strong> Tutarsız yöntemler uygulamanın katmanlarında görünmez boşluklar ve performans sorunları bırakır." },
+    { cur: 2, tone: "info", desc: "İzole çalışan ekip üyeleri API değişikliklerini ve riskleri birbirine aktarmadı.", caption: "<strong>3. İletişim &amp; Takım Eksikliği:</strong> Zayıf iletişim ve dijital izolasyon hataların erken fark edilmesini engeller." },
+    { cur: 3, tone: "bad", desc: "Saldırgan zayıf katmandan yetkisiz giriş yaptı; kullanıcıların kişisel verileri kopyalandı.", caption: "<strong>4. Veri İhlali &amp; Suç:</strong> Tek bir ihlal, geniş ölçekli gizlilik ve mülkiyet zararına dönüşür." },
+    { cur: 4, tone: "violet", desc: "Zararlı çıktı/karar otomatik bir YZ modülünden gelse bile tasarım sorumluluğu mühendislik ekibindedir.", caption: "<strong>5. Etik Sorumluluk:</strong> Teknoloji ne kadar otonom görünürse görünsün, karar mekanizmasını tasarlayan mühendisler etik hesap verebilirlik taşır." }
+  ];
+  const el = document.getElementById("issues-stepper");
+  if (el && window.Lab) {
+    Lab.stepper(el, {
+      title: "Çağdaş Mühendislik Risk Zinciri (Sorunlar Nasıl Birbirini Tetikler?)",
+      frames,
+      render(f, idx, stage) {
+        const boxes = chain.map((c, i) => {
+          const on = i === f.cur;
+          const border = on ? `var(--${f.tone})` : "var(--border-strong)";
+          const bg = on ? `var(--${f.tone}-bg)` : "var(--paper)";
+          return `<div style="padding:8px 12px;border:2px solid ${border};border-radius:10px;background:${bg};font-weight:${on?700:500};color:var(--fg)">${i + 1}. ${c}</div>`;
+        }).join('<span style="color:var(--fg-subtle);font-weight:700">→</span>');
+        stage.innerHTML = `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 4px">${boxes}</div><p class="src" style="margin-top:8px">${f.desc}</p>`;
+      }
+    });
+  }
+})();
+</script>
